@@ -73,6 +73,7 @@ include = ["src", "tests"]
 [tool.pytest]
 testpaths = ["tests"]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
 addopts = ["-q"]
 # `strict_config` turns a typo in this very table into an error instead of a silently ignored setting.
 strict_config = true
@@ -85,5 +86,5 @@ dev = [
     "prek>=0.5.7",
     "pyright[nodejs]>=1.1.414",
     "ruff>=0.17.3",
-    "ty==0.0.95",  # Exact: ty's diagnostics may change between any two 0.0.x releases.
+    "ty~=1.5.0",
 ]
