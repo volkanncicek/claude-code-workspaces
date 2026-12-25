@@ -73,6 +73,7 @@ include = ["src", "tests"]
 [tool.pytest]
 testpaths = ["tests"]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
 addopts = ["-q"]
 # `strict_config` turns a typo in this very table into an error instead of a silently ignored setting.
 strict_config = true
