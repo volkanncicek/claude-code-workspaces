@@ -2,11 +2,6 @@
 
 Open work for `ccw`, and the ideas that were weighed and refused. Finished work leaves this file for `CHANGELOG.md`. Nothing here is a promise about a release.
 
-## Next
-
-- [ ] **Declare ty with a lower bound instead of a minor pin.** Dependabot rewrites a `~=` requirement into a range (keyexec's PR 16 turned `ty~=1.2.0` into `ty>=1.2,<1.5`), so the pin does not hold, and `uv.lock` already fixes the version every check runs. Next: change `ty~=1.5.0` to `ty>=1.5` in `pyproject.toml`, run `uv lock`, and check that `uv.lock` still resolves the same ty.
-- [ ] **Close the two packaging gaps against the repo standard.** `pyproject.toml` has `license = "MIT"` but no `license-files = ["LICENSE"]`, and the README has no Python version badge. Measured on 2026-12-25; `python ~/.claude/skills/repo-standard/audit.py claude-code-workspaces` re-measures it. Next: add the field, then add the `python/required-version-toml` badge, whose exact URL is in keyexec's README and only needs the repository name changed. PyPI shows both from the next release on.
-
 ## Later
 
 - [ ] **Add a tmux launcher.** The core is platform independent and CI runs the whole suite on Ubuntu, but Windows Terminal is the only `Launcher` implementation, so this is the most valuable contribution the project can receive. `Launcher` is a `Protocol`, and nothing else should need to change; WezTerm, Ghostty and the VS Code terminal become plausible once a second implementation shows where the interface is wrong. Next: check which terminal the person asking actually uses before assuming tmux. **Trigger:** a user asks for Linux or macOS, or the maintainer runs `ccw` on a Mac, since a real tmux session cannot be verified from the Windows machine.

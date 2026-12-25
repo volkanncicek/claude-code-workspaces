@@ -1,6 +1,6 @@
 # claude-code-workspaces
 
-[![PyPI](https://img.shields.io/pypi/v/claude-code-workspaces)](https://pypi.org/project/claude-code-workspaces/) [![CI](https://github.com/volkanncicek/claude-code-workspaces/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/volkanncicek/claude-code-workspaces/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/claude-code-workspaces)](https://pypi.org/project/claude-code-workspaces/) [![Python](https://img.shields.io/python/required-version-toml?tomlFilePath=https%3A%2F%2Fraw.githubusercontent.com%2Fvolkanncicek%2Fclaude-code-workspaces%2Fmain%2Fpyproject.toml)](https://pypi.org/project/claude-code-workspaces/) [![CI](https://github.com/volkanncicek/claude-code-workspaces/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/volkanncicek/claude-code-workspaces/actions/workflows/ci.yml)
 
 **Search your Claude Code conversations, keep the ones that matter, group them into named workspaces, and reopen a whole set as Windows Terminal tabs and split panes.**
 
