@@ -2,7 +2,9 @@
 
 A TUI and CLI that saves, restores and manages Claude Code sessions as named workspaces, on Windows Terminal.
 
-Three records live under `docs/`, all gitignored (`*.local.md`) and deliberately not published. `DESIGN.local.md` holds the decisions, their reasons and the measurements behind them; it is a record rather than forever canon, so when behaviour is in doubt prefer the non-negotiables below and the self-contained comments in the code itself. `BACKLOG.local.md` holds what is decided but not done, what is deliberately out of scope, and what is still an open question — **read it before proposing work**, because several things that look like gaps are deliberate and several others already carry the measurement that should decide them. `NOTES.local.md` is working notes.
+`BACKLOG.md` holds what is open, what would trigger it and what was rejected with the reason: **read it before proposing work**, because several things that look like gaps are deliberate.
+
+Two records live under `docs/`, both gitignored (`*.local.md`) and deliberately not published. `DESIGN.local.md` holds the decisions, their reasons and the measurements behind them; it is a record rather than forever canon, so when behaviour is in doubt prefer the non-negotiables below and the self-contained comments in the code itself. `NOTES.local.md` is working notes, including the measurements behind some backlog items.
 
 ## Non-negotiables
 
