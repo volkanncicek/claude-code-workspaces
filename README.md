@@ -91,7 +91,7 @@ herdr answers the crash case *better* than any restore tool, because it makes th
 
 The core builds on `claude agents --json` and `~/.claude/projects`, which are the same everywhere. Only opening panes is platform specific, and it lives behind the `Launcher` interface: on macOS and Linux everything else works, and the open key says it needs Windows Terminal.
 
-Windows Terminal came first because it is the one launcher the author can test. A tmux launcher is planned, and other terminals are welcome: see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+Windows Terminal came first because it is the one launcher the author can test. A tmux launcher is planned, and other terminals are welcome: see [`CONTRIBUTING.md`](https://github.com/volkanncicek/claude-code-workspaces/blob/main/CONTRIBUTING.md).
 
 ## Development
 
@@ -102,7 +102,7 @@ uv tool install --editable ./claude-code-workspaces
 
 `ccw` then runs the working tree from any shell. After adding a dependency, run the install again with `--force`.
 
-[`CONTRIBUTING.md`](CONTRIBUTING.md) covers setup, checks and conventions, [`SECURITY.md`](SECURITY.md) what the tool reads and writes, and [`CHANGELOG.md`](CHANGELOG.md) each release.
+[`CONTRIBUTING.md`](https://github.com/volkanncicek/claude-code-workspaces/blob/main/CONTRIBUTING.md) covers setup, checks and conventions, [`SECURITY.md`](https://github.com/volkanncicek/claude-code-workspaces/blob/main/SECURITY.md) what the tool reads and writes, and [`CHANGELOG.md`](https://github.com/volkanncicek/claude-code-workspaces/blob/main/CHANGELOG.md) each release.
 
 ## Not affiliated with Anthropic
 
@@ -110,4 +110,4 @@ This is an independent project. It is not affiliated with, endorsed by, or spons
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](https://github.com/volkanncicek/claude-code-workspaces/blob/main/LICENSE).

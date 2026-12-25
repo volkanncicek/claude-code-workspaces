@@ -4,7 +4,7 @@
 
 Report privately through GitHub: **[Security → Report a vulnerability](https://github.com/volkanncicek/claude-code-workspaces/security/advisories/new)**. Please do not open a public issue for a security problem.
 
-This is a small single-maintainer project. Expect an acknowledgement within a week, and a fix released as a new version on PyPI once the problem is confirmed. If it is not a `ccw` bug but a Claude Code one, report it to Anthropic instead and let me know so I can document the interaction here.
+This is a small single-maintainer project. Expect an acknowledgement within a week, and a fix released as a new version on PyPI once the problem is confirmed. The advisory is published with the fix; if no fix has shipped 90 days after your report, you are free to disclose it yourself. If it is not a `ccw` bug but a Claude Code one, report it to Anthropic instead and let me know so I can document the interaction here.
 
 ## What the tool touches
 
